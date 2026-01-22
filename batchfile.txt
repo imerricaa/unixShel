@@ -1,0 +1,6 @@
+ls -l; pwd; whoami
+echo "This is a test batch file"
+mkdir test_dir; ls
+rmdir test_dir
+date; uname -a
+quit
